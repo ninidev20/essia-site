@@ -1,0 +1,80 @@
+# ESSIA Site
+
+Página oficial de **ESSIA** — _«La esencia de crear»_, una familia de herramientas creativas open source centrada en la identidad, la libertad y la capacidad humana de crear.
+
+## La familia ESSIA
+
+| #   | Instrumento      | Disciplina                                  | Estado actual                             |
+| :-- | :--------------- | :------------------------------------------ | :---------------------------------------- |
+| 01  | **ESSIA Eidos**  | Edición visual y prototipado de páginas web | En desarrollo activo (primer instrumento) |
+| 02  | **ESSIA Aurea**  | Ilustración vectorial                       | En horizonte (visión de la familia)       |
+| 03  | **ESSIA Gaia**   | Modelado y creación 3D                      | En horizonte (visión de la familia)       |
+| 04  | **ESSIA Aion**   | Animación y movimiento                      | En horizonte (visión de la familia)       |
+| 05  | **ESSIA Luma**   | Edición y composición de imágenes           | En horizonte (visión de la familia)       |
+| 06  | **ESSIA Chroma** | Color, tipografía y sistemas de diseño      | En horizonte (visión de la familia)       |
+
+## Stack técnico
+
+- **SvelteKit 3** + **Svelte 5** (modo runes estricto)
+- **TypeScript 6**
+- **CSS nativo** con tokens de diseño propios (`src/lib/styles/tokens.css`)
+- **Pruebas unitarias** con el runner nativo de Node (`node --test`)
+
+## Dirección visual
+
+Implementa **Atelier Crepuscular** (crepúsculo índigo-amatista cálido `#0E091D`, luz marfil vela `#FAF5EC`, dorado suave `#F3C476` y lentes de cuarzo) complementada con el pliego editorial en alabastro cálido (`#FAF6EE`) de **Códice de Luz** y micro-instrumentos interactivos por disciplina inspirados en **Taller Abierto**.
+
+Más detalles en [docs/DESIGN_SPEC.md](docs/DESIGN_SPEC.md).
+
+## Scripts disponibles
+
+```bash
+# Servidor de desarrollo
+npm run dev
+
+# Comprobación de tipos Svelte y TypeScript
+npm run check
+
+# Formateo y linter (Prettier + ESLint)
+npm run lint
+npm run format
+
+# Pruebas automatizadas
+npm test
+
+# Build de producción y vista previa local
+npm run build
+npm run preview
+```
+
+## Estructura principal
+
+```text
+src/
+├── app.html
+├── lib/
+│   ├── assets/favicon.svg
+│   ├── components/
+│   │   ├── CommunitySection.svelte
+│   │   ├── DisciplineSandbox.svelte
+│   │   ├── EcosystemSection.svelte
+│   │   ├── EssiaEmblem.svelte
+│   │   ├── HeroSection.svelte
+│   │   ├── PhilosophySection.svelte
+│   │   ├── ProductGlyph.svelte
+│   │   ├── SiteFooter.svelte
+│   │   └── SiteHeader.svelte
+│   ├── data/
+│   │   ├── craft-math.ts
+│   │   └── ecosystem.ts
+│   └── styles/
+│       ├── base.css
+│       └── tokens.css
+└── routes/
+    ├── +layout.svelte
+    └── +page.svelte
+tests/
+└── essia.test.ts
+docs/
+└── DESIGN_SPEC.md
+```

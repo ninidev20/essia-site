@@ -1,0 +1,77 @@
+/* ==========================================================================
+   ESSIA Design Tokens — Dirección «Atelier Crepuscular»
+   Con respiración editorial marfil (Códice de Luz) y precisión táctil (Taller Abierto)
+   ========================================================================== */
+
+:root {
+	/* --- Superficies crepusculares (nunca negro puro #000) --- */
+	--essia-twilight-950: #0b0718;
+	--essia-twilight-900: #0e091d;
+	--essia-twilight-850: #130d26;
+	--essia-twilight-800: #17112b;
+	--essia-twilight-700: #21193b;
+
+	/* --- Superficies ópticas translúcidas (cuarzo ahumado cálido, nunca cajas moradas) --- */
+	--essia-quartz-surface: rgba(250, 245, 236, 0.038);
+	--essia-quartz-surface-hover: rgba(250, 245, 236, 0.068);
+	--essia-quartz-border: rgba(212, 191, 255, 0.16);
+	--essia-quartz-border-gold: rgba(243, 196, 118, 0.34);
+	--essia-dock-bg: rgba(17, 11, 34, 0.82);
+
+	/* --- Superficies editoriales diurnas (Códice de Luz) --- */
+	--essia-alabaster-100: #faf6ee;
+	--essia-alabaster-200: #f2ece1;
+	--essia-alabaster-300: #e7dfd0;
+	--essia-alabaster-border: #dfd6c6;
+
+	/* --- Tintas y lectura sobre crepúsculo (contraste >= 7:1) --- */
+	--essia-ink-light: #faf5ec;
+	--essia-ink-light-secondary: #cbc1e1;
+	--essia-ink-light-muted: #9f93bd;
+
+	/* --- Tintas y lectura sobre alabastro (contraste AAA > 13:1) --- */
+	--essia-ink-dark: #1b1429;
+	--essia-ink-dark-secondary: #493f5d;
+	--essia-ink-dark-muted: #665b7c;
+
+	/* --- Espectro luminoso de marca --- */
+	--essia-gold-bright: #fff4da;
+	--essia-gold-soft: #f3c476;
+	--essia-gold-warm: #e5a94c;
+	--essia-gold-ink: #a56a12;
+	--essia-lavender-bright: #dfd0ff;
+	--essia-lavender-soft: #c9b3ff;
+	--essia-violet-silk: #9b6bff;
+	--essia-amethyst-ink: #6435b5;
+
+	/* --- Tipografía --- */
+	--font-sans: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--font-serif: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+	/* --- Escala tipográfica fluida --- */
+	--text-xs: 0.75rem;
+	--text-sm: 0.875rem;
+	--text-base: 1rem;
+	--text-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+	--text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+	--text-2xl: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
+	--text-3xl: clamp(2.15rem, 1.6rem + 2.4vw, 3.35rem);
+	--text-hero: clamp(2.35rem, 1.55rem + 3.6vw, 4.35rem);
+
+	/* --- Espaciado y contenedor --- */
+	--container-max: 72rem;
+	--container-narrow: 56rem;
+	--gutter: clamp(1.125rem, 3vw, 2.5rem);
+	--section-pad: clamp(4.25rem, 8vw, 7.5rem);
+
+	/* --- Radios y curvas de movimiento --- */
+	--radius-sm: 0.5rem;
+	--radius-md: 1rem;
+	--radius-lg: 1.5rem;
+	--radius-pill: 9999px;
+	--ease-optical: cubic-bezier(0.22, 1, 0.36, 1);
+	--duration-fast: 180ms;
+	--duration-base: 340ms;
+	--duration-slow: 680ms;
+}
