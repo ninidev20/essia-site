@@ -42,6 +42,13 @@ export const SITE_META = {
 		'ESSIA es una familia de herramientas creativas open source centrada en la identidad, la libertad y la capacidad humana de crear. Comenzando hoy con ESSIA Eidos.'
 } as const;
 
+export const EXTERNAL_LINKS = {
+	githubSite: 'https://github.com/ninidev20/essia-site',
+	githubEidos: 'https://github.com/ninidev20/essia-eidos',
+	githubProfile: 'https://github.com/ninidev20',
+	discord: 'https://discord.gg/rSGZqsykDk'
+} as const;
+
 export const NAV_ITEMS: readonly NavItem[] = [
 	{ id: 'ecosistema', label: 'Ecosistema' },
 	{ id: 'filosofia', label: 'Filosofía' },

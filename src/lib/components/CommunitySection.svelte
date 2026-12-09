@@ -35,6 +35,27 @@
 			</div>
 		</div>
 
+		<div class="community-actions">
+			<a
+				href="https://discord.gg/rSGZqsykDk"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="essia-btn essia-btn--primary"
+			>
+				<span>Unirse al Discord de la comunidad</span>
+				<span aria-hidden="true">↗</span>
+			</a>
+			<a
+				href="https://github.com/ninidev20/essia-site"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="essia-btn essia-btn--ghost"
+			>
+				<span>Ver essia-site en GitHub</span>
+				<span aria-hidden="true">↗</span>
+			</a>
+		</div>
+
 		<aside class="origin-note" aria-label="Origen comunitario">
 			<span class="origin-spark" aria-hidden="true">✦</span>
 			<p>
@@ -125,6 +146,15 @@
 		font-size: var(--text-sm);
 		line-height: 1.66;
 		color: var(--essia-ink-light-secondary);
+	}
+
+	.community-actions {
+		margin-top: 0.5rem;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 0.85rem;
 	}
 
 	.origin-note {

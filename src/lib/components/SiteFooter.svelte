@@ -43,6 +43,34 @@
 				{/each}
 			</ul>
 		</div>
+		<div class="footer-col">
+			<h2 class="footer-heading">Código y comunidad</h2>
+			<ul class="footer-list">
+				<li>
+					<a
+						href="https://github.com/ninidev20/essia-site"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						GitHub · essia-site ↗
+					</a>
+				</li>
+				<li>
+					<a
+						href="https://github.com/ninidev20/essia-eidos"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						GitHub · essia-eidos ↗
+					</a>
+				</li>
+				<li>
+					<a href="https://discord.gg/rSGZqsykDk" target="_blank" rel="noopener noreferrer">
+						Discord comunitario ↗
+					</a>
+				</li>
+			</ul>
+		</div>
 	</div>
 
 	<div class="essia-container footer-bottom">
@@ -152,8 +180,8 @@
 
 	@media (min-width: 48rem) {
 		.footer-inner {
-			grid-template-columns: 1.4fr 0.7fr 1.1fr;
-			gap: 3rem;
+			grid-template-columns: 1.3fr 0.65fr 1fr 0.95fr;
+			gap: 2.25rem;
 		}
 	}
 </style>
