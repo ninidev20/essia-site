@@ -78,3 +78,7 @@ tests/
 docs/
 └── DESIGN_SPEC.md
 ```
+
+## Licencia
+
+El código de esta web está bajo licencia [MIT](LICENSE). El nombre ESSIA, el emblema y el wordmark `ESSIΛ` son marcas de Ricardo A. Sanjur G. y no están incluidos en esa licencia.
