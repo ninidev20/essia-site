@@ -79,6 +79,14 @@ docs/
 └── DESIGN_SPEC.md
 ```
 
+## Despliegue
+
+El repo está conectado a **Cloudflare Workers Builds** (cuenta de NiniDev20, Worker `essia-site`). Cada push a `main` construye y **publica en producción**, así que todo cambio entra por rama y PR, y solo se fusiona con el visto bueno de Ricardo. No hay `deploy.yml` ni secretos en GitHub.
+
+Gestor de paquetes: **npm** (versión fijada en `packageManager`). Instala con `npm ci`.
+
 ## Licencia
 
-El código de esta web está bajo licencia [MIT](LICENSE). El nombre ESSIA, el emblema y el wordmark `ESSIΛ` son marcas de Ricardo A. Sanjur G. y no están incluidos en esa licencia.
+El código de esta web está bajo la [GNU Affero General Public License v3.0 o posterior](LICENSE) (`AGPL-3.0-or-later`). Si ofreces una versión modificada de este sitio como servicio en red, tienes que ofrecer su código fuente a quienes lo usen; el pie de la página enlaza este repositorio por esa razón.
+
+El nombre ESSIA, el emblema y el wordmark `ESSIΛ` son marcas de Ricardo A. Sanjur G. y no están incluidos en esa licencia.

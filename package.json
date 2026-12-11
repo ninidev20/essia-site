@@ -2,13 +2,13 @@
 	"name": "essia-site",
 	"version": "0.0.1",
 	"private": true,
-	"license": "MIT",
+	"license": "AGPL-3.0-or-later",
 	"type": "module",
 	"imports": {
 		"#lib": "./src/lib/index.js",
 		"#lib/*": "./src/lib/*"
 	},
-	"packageManager": "bun",
+	"packageManager": "npm@10.9.9",
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
