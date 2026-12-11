@@ -11,8 +11,8 @@
 			</a>
 			<p class="footer-motto">«{SITE_META.motto}»</p>
 			<p class="footer-summary">
-				Familia de herramientas creativas open source. Comenzando hoy con ESSIA Eidos en desarrollo
-				activo.
+				Familia de herramientas creativas open source. Comenzando hoy con ESSIA Eidos, ya en línea y
+				en desarrollo activo.
 			</p>
 		</div>
 
@@ -46,6 +46,9 @@
 		<div class="footer-col">
 			<h2 class="footer-heading">Código y comunidad</h2>
 			<ul class="footer-list">
+				<li>
+					<a href="https://eidos.essia.ninidev20.dev" rel="noopener">ESSIA Eidos en línea ↗</a>
+				</li>
 				<li>
 					<a
 						href="https://github.com/ninidev20/essia-site"

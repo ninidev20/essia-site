@@ -98,3 +98,13 @@ void describe('SEO y vista previa al compartir', async () => {
 		assert.ok(SITE_META.ogImage.alt.length > 20);
 	});
 });
+
+void describe('Eidos en línea', async () => {
+	await it('solo ESSIA Eidos tiene dirección en línea, y es la suya', () => {
+		const enLinea = ESSIA_PRODUCTS.filter((p) => p.liveUrl);
+		assert.deepEqual(
+			enLinea.map((p) => [p.id, p.liveUrl]),
+			[['eidos', 'https://eidos.essia.ninidev20.dev']]
+		);
+	});
+});

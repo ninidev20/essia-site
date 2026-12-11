@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { NAV_ITEMS } from '#lib/data/ecosystem.js';
+	import { EXTERNAL_LINKS, NAV_ITEMS } from '#lib/data/ecosystem.js';
 	import EssiaEmblem from './EssiaEmblem.svelte';
 
 	let menuOpen = $state(false);
@@ -32,9 +32,10 @@
 		</ul>
 
 		<div class="dock-actions">
-			<a href="#ecosistema" class="status-pill">
+			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
+			<a href={EXTERNAL_LINKS.eidosApp} class="status-pill" rel="noopener">
 				<span class="status-dot" aria-hidden="true"></span>
-				<span>Eidos · En desarrollo</span>
+				<span>Abrir Eidos ↗</span>
 			</a>
 
 			<button
@@ -62,6 +63,10 @@
 					</li>
 				{/each}
 			</ul>
+			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
+			<a href={EXTERNAL_LINKS.eidosApp} class="mobile-link" rel="noopener" onclick={closeMenu}>
+				Abrir ESSIA Eidos ↗
+			</a>
 			<a href="#comunidad" class="essia-btn essia-btn--primary mobile-cta" onclick={closeMenu}>
 				Participar en la comunidad ✦
 			</a>
