@@ -89,7 +89,7 @@ export const ESSIA_PRODUCTS: readonly EssiaProduct[] = [
 		summary:
 			'El primer cimiento de la familia ESSIA. Un espacio dedicado a diseñar y prototipar páginas web con claridad visual y respeto por la estructura del medio.',
 		honestyNote:
-			'Ya puedes usar su v0 en tu navegador, sin cuenta: diseñas tu página y te llevas el código en HTML o Svelte. Sigue en desarrollo activo: todavía no es una herramienta terminada ni tiene colaboración por link.',
+			'Ya puedes usar su v0 en tu navegador, sin cuenta: diseñas tu página, la editas en vivo con otra persona compartiendo un link y te llevas el código en HTML o Svelte. Sigue en desarrollo activo: todavía no es una herramienta terminada.',
 		craftPrompt: 'Explora los tres ejes conceptuales de Eidos',
 		liveUrl: 'https://eidos.essia.ninidev20.dev'
 	},
