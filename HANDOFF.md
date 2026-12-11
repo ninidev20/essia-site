@@ -1,5 +1,9 @@
 # HANDOFF — ESSIA Site
 
+## Actualización 2026-12-11, más tarde (Klarihel, rama `chore/bun`)
+
+- Ricardo volvió a elegir **Bun** para todo: `bun.lock`, `packageManager: bun@1.4.4`, sin `package-lock.json` ni `.npmrc`. Los comandos de abajo se corren con `bun run`.
+
 ## Actualización 2026-12-11 (Claude, rama `chore/agpl-npm-enlaces`)
 
 - Licencia cambiada de MIT a **AGPL-3.0-or-later** por decisión de Ricardo (2026-12-11). El pie enlaza la licencia y el código fuente. Test: `tests/license.test.ts`.
