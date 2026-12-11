@@ -1,4 +1,16 @@
-# HANDOFF — ESSIA Site (Primera Versión Completa)
+# HANDOFF — ESSIA Site
+
+## Actualización 2026-12-11 (Claude, rama `chore/agpl-npm-enlaces`)
+
+- Licencia cambiada de MIT a **AGPL-3.0-or-later** por decisión de Ricardo (2026-12-11). El pie enlaza la licencia y el código fuente. Test: `tests/license.test.ts`.
+- Gestor cambiado a **npm** (regla de Ricardo del 2026-12-09): `package-lock.json`, `packageManager: npm@10.9.9`, sin `bun.lock`.
+- `AGENTS.md` con las reglas del repo y `docs/tickets/` con el trabajo pendiente.
+- Ya resueltos de la lista de abajo: enlaces reales (punto 2), adaptador Cloudflare (punto 4) y commit inicial (punto 5). El sitio ya está desplegado por Workers Builds desde `main`.
+- Sigue pendiente: QA visual en navegador real (ticket 01).
+
+---
+
+## Sesión original 2026-12-09 (Primera Versión Completa)
 
 **Fecha:** 2026-12-09  
 **Agente implementador:** Gemini Neon (Antigravity)  

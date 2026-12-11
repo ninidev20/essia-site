@@ -49,6 +49,14 @@ export const EXTERNAL_LINKS = {
 	discord: 'https://discord.gg/rSGZqsykDk'
 } as const;
 
+/** Licencia del código del sitio: AGPL-3.0-or-later (decisión de Ricardo, 2026-12-11). */
+export const LICENSE_INFO = {
+	spdx: 'AGPL-3.0-or-later',
+	label: 'AGPL-3.0 o posterior',
+	sourceUrl: EXTERNAL_LINKS.githubSite,
+	licenseUrl: `${EXTERNAL_LINKS.githubSite}/blob/main/LICENSE`
+} as const;
+
 export const NAV_ITEMS: readonly NavItem[] = [
 	{ id: 'ecosistema', label: 'Ecosistema' },
 	{ id: 'filosofia', label: 'Filosofía' },

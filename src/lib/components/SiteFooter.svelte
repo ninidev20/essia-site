@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { ESSIA_PRODUCTS, NAV_ITEMS, SITE_META } from '#lib/data/ecosystem.js';
+	import { ESSIA_PRODUCTS, LICENSE_INFO, NAV_ITEMS, SITE_META } from '#lib/data/ecosystem.js';
 	import EssiaEmblem from './EssiaEmblem.svelte';
 </script>
 
@@ -75,6 +75,18 @@
 
 	<div class="essia-container footer-bottom">
 		<span>ESSIA · Proyecto Open Source</span>
+		<span>
+			Código bajo
+			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
+			<a href={LICENSE_INFO.licenseUrl} target="_blank" rel="noopener noreferrer license">
+				{LICENSE_INFO.label}
+			</a>
+			·
+			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
+			<a href={LICENSE_INFO.sourceUrl} target="_blank" rel="noopener noreferrer">
+				Ver el código fuente ↗
+			</a>
+		</span>
 		<span>Origen comunitario vinculado a NiniDev20 · Identidad independiente</span>
 	</div>
 </footer>
@@ -176,6 +188,16 @@
 		font-family: var(--font-mono);
 		font-size: var(--text-xs);
 		color: var(--essia-ink-light-muted);
+	}
+
+	.footer-bottom a {
+		color: var(--essia-gold-soft);
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+	}
+
+	.footer-bottom a:hover {
+		color: var(--essia-ink-light);
 	}
 
 	@media (min-width: 48rem) {
