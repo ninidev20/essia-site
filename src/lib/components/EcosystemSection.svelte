@@ -30,7 +30,7 @@
 			</h2>
 			<p class="section-lead">
 				Presentamos la familia completa con total transparencia: <strong>ESSIA Eidos</strong> es el primer
-				instrumento actualmente en desarrollo activo; los cinco restantes forman el horizonte planificado
+				instrumento, ya en línea y en desarrollo activo; los cinco restantes forman el horizonte planificado
 				de ESSIA. Selecciona cada lente para explorar su propósito.
 			</p>
 		</header>
@@ -65,6 +65,14 @@
 					<strong>Estado real:</strong>
 					{selectedProduct.honestyNote}
 				</p>
+
+				{#if selectedProduct.liveUrl}
+					<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
+					<a href={selectedProduct.liveUrl} class="essia-btn essia-btn--primary" rel="noopener">
+						<span>Abrir {selectedProduct.name}</span>
+						<span aria-hidden="true">↗</span>
+					</a>
+				{/if}
 			</div>
 
 			<div class="focal-craft">

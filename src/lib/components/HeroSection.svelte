@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { SITE_META } from '#lib/data/ecosystem.js';
+	import { EXTERNAL_LINKS, SITE_META } from '#lib/data/ecosystem.js';
 	import EssiaEmblem from './EssiaEmblem.svelte';
 </script>
 
@@ -30,7 +30,12 @@
 		</p>
 
 		<div class="hero-actions">
-			<a href="#ecosistema" class="essia-btn essia-btn--primary">
+			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
+			<a href={EXTERNAL_LINKS.eidosApp} class="essia-btn essia-btn--primary" rel="noopener">
+				<span>Probar ESSIA Eidos</span>
+				<span aria-hidden="true">↗</span>
+			</a>
+			<a href="#ecosistema" class="essia-btn essia-btn--ghost">
 				<span>Explorar los seis instrumentos</span>
 				<span aria-hidden="true">✦</span>
 			</a>
@@ -44,7 +49,7 @@
 			</div>
 			<div class="fact-item">
 				<dt>Foco actual</dt>
-				<dd>ESSIA Eidos · En desarrollo</dd>
+				<dd>ESSIA Eidos · v0 en línea</dd>
 			</div>
 			<div class="fact-item">
 				<dt>Principio</dt>

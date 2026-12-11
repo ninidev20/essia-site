@@ -15,6 +15,8 @@ export interface EssiaProduct {
 	readonly summary: string;
 	readonly honestyNote: string;
 	readonly craftPrompt: string;
+	/** Dirección donde ya se puede usar, si está en línea. */
+	readonly liveUrl?: string;
 }
 
 export interface PhilosophyPillar {
@@ -53,6 +55,7 @@ export const SITE_META = {
 export const EXTERNAL_LINKS = {
 	githubSite: 'https://github.com/ninidev20/essia-site',
 	githubEidos: 'https://github.com/ninidev20/essia-eidos',
+	eidosApp: 'https://eidos.essia.ninidev20.dev',
 	githubProfile: 'https://github.com/ninidev20',
 	discord: 'https://discord.gg/rSGZqsykDk'
 } as const;
@@ -81,13 +84,14 @@ export const ESSIA_PRODUCTS: readonly EssiaProduct[] = [
 		etymology: 'εἶδος · Forma, arquetipo y estructura visual',
 		discipline: 'Edición visual y prototipado de páginas web',
 		status: 'active-development',
-		statusLabel: 'Primer instrumento · En desarrollo activo',
-		statusShort: 'En desarrollo',
+		statusLabel: 'Primer instrumento · v0 en línea, en desarrollo activo',
+		statusShort: 'v0 en línea',
 		summary:
 			'El primer cimiento de la familia ESSIA. Un espacio dedicado a diseñar y prototipar páginas web con claridad visual y respeto por la estructura del medio.',
 		honestyNote:
-			'Actualmente en desarrollo inicial. Todavía no es una herramienta terminada ni cuenta con lanzamiento público definitivo.',
-		craftPrompt: 'Explora los tres ejes conceptuales de Eidos'
+			'Ya puedes usar su v0 en tu navegador, sin cuenta: diseñas tu página y te llevas el código en HTML o Svelte. Sigue en desarrollo activo: todavía no es una herramienta terminada ni tiene colaboración por link.',
+		craftPrompt: 'Explora los tres ejes conceptuales de Eidos',
+		liveUrl: 'https://eidos.essia.ninidev20.dev'
 	},
 	{
 		id: 'aurea',
