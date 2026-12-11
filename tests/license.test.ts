@@ -27,11 +27,11 @@ void describe('Licencia del sitio (AGPL-3.0-or-later, decisión 2026-12-11)', as
 	});
 });
 
-void describe('Gestor de paquetes (npm para todo, decisión 2026-12-09)', async () => {
-	await it('fija npm en packageManager y no deja lockfile de Bun', () => {
+void describe('Gestor de paquetes (Bun para todo, decisión 2026-12-11)', async () => {
+	await it('fija Bun en packageManager y no deja lockfile de npm', () => {
 		const pkg = JSON.parse(read('package.json')) as { packageManager?: string };
-		assert.match(pkg.packageManager ?? '', /^npm@\d+\.\d+\.\d+$/);
-		assert.throws(() => read('bun.lock'));
-		assert.ok(read('package-lock.json').length > 0);
+		assert.match(pkg.packageManager ?? '', /^bun@\d+\.\d+\.\d+$/);
+		assert.throws(() => read('package-lock.json'));
+		assert.ok(read('bun.lock').length > 0);
 	});
 });

@@ -30,21 +30,21 @@ Más detalles en [docs/DESIGN_SPEC.md](docs/DESIGN_SPEC.md).
 
 ```bash
 # Servidor de desarrollo
-npm run dev
+bun run dev
 
 # Comprobación de tipos Svelte y TypeScript
-npm run check
+bun run check
 
 # Formateo y linter (Prettier + ESLint)
-npm run lint
-npm run format
+bun run lint
+bun run format
 
 # Pruebas automatizadas
-npm test
+bun run test
 
 # Build de producción y vista previa local
-npm run build
-npm run preview
+bun run build
+bun run preview
 ```
 
 ## Estructura principal
@@ -83,7 +83,7 @@ docs/
 
 El repo está conectado a **Cloudflare Workers Builds** (cuenta de NiniDev20, Worker `essia-site`). Cada push a `main` construye y **publica en producción**, así que todo cambio entra por rama y PR, y solo se fusiona con el visto bueno de Ricardo. No hay `deploy.yml` ni secretos en GitHub.
 
-Gestor de paquetes: **npm** (versión fijada en `packageManager`). Instala con `npm ci`.
+Gestor de paquetes: **Bun** (versión fijada en `packageManager`). Instala con `bun install`.
 
 ## Licencia
 
