@@ -84,3 +84,17 @@ void describe('Interactive discipline craft math', async () => {
 		assert.equal(harmony.gold + harmony.iris + harmony.ivory, 100);
 	});
 });
+
+void describe('SEO y vista previa al compartir', async () => {
+	await it('usa una dirección canónica absoluta en https', () => {
+		assert.match(SITE_META.url, /^https:\/\/[^/]+$/);
+	});
+
+	await it('declara una imagen de vista previa de 1200×630 que existe en static', async () => {
+		const { existsSync } = await import('node:fs');
+		assert.equal(SITE_META.ogImage.width, 1200);
+		assert.equal(SITE_META.ogImage.height, 630);
+		assert.ok(existsSync(new URL(`../static${SITE_META.ogImage.path}`, import.meta.url)));
+		assert.ok(SITE_META.ogImage.alt.length > 20);
+	});
+});

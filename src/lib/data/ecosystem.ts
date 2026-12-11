@@ -39,7 +39,15 @@ export const SITE_META = {
 	motto: 'La esencia de crear',
 	title: 'ESSIA — La esencia de crear · Familia de herramientas creativas open source',
 	description:
-		'ESSIA es una familia de herramientas creativas open source centrada en la identidad, la libertad y la capacidad humana de crear. Comenzando hoy con ESSIA Eidos.'
+		'ESSIA es una familia de herramientas creativas open source centrada en la identidad, la libertad y la capacidad humana de crear. Comenzando hoy con ESSIA Eidos.',
+	/** Dirección pública canónica: las URL de SEO y de vista previa deben ser absolutas. */
+	url: 'https://essia.ninidev20.dev',
+	ogImage: {
+		path: '/og.png',
+		width: 1200,
+		height: 630,
+		alt: 'Emblema de ESSIA junto al lema «La esencia de crear»: familia de herramientas creativas abiertas, hechas en público.'
+	}
 } as const;
 
 export const EXTERNAL_LINKS = {
