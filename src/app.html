@@ -10,26 +10,23 @@
 			rel="stylesheet"
 			href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
 		/>
-		<!-- Mudanza a ninidev20.dev: en el subdominio, static/mudanza.js redirige o avisa si hay algo guardado. -->
+		<!-- En el subdominio, static/redirigir.js manda a la misma página en ninidev20.dev. -->
 		<style>
-			html[data-mudanza] body {
+			html[data-redirigir] body {
 				visibility: hidden;
 			}
 		</style>
 		<script>
 			(function () {
 				if (location.hostname !== 'essia.ninidev20.dev') return;
-				try {
-					if (sessionStorage.getItem('ninidev20.mudanza.quedarme')) return;
-				} catch (e) {}
 				var html = document.documentElement;
-				html.dataset.mudanza = '';
-				import('%sveltekit.assets%/mudanza.js')
+				html.dataset.redirigir = '';
+				import('%sveltekit.assets%/redirigir.js')
 					.then(function (m) {
-						return m.enviar();
+						m.enviar();
 					})
 					.catch(function () {
-						delete html.dataset.mudanza;
+						delete html.dataset.redirigir;
 					});
 			})();
 		</script>
