@@ -10,6 +10,8 @@ const gitignorePath = path.resolve(import.meta.dirname, '.gitignore');
 
 export default defineConfig(
 	includeIgnoreFile(gitignorePath),
+	// JS de navegador sin tipos estrictos (la mudanza del subdominio y su IndexedDB de prueba).
+	{ ignores: ['static/**', 'tests/apoyo/**'] },
 	js.configs.recommended,
 	ts.configs.recommendedTypeChecked,
 	svelte.configs.recommended,
