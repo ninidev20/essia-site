@@ -221,3 +221,22 @@ export function getProductById(id: ProductId): EssiaProduct {
 	const found = ESSIA_PRODUCTS.find((product) => product.id === id);
 	return found ?? ESSIA_PRODUCTS[0];
 }
+
+/** La casa de NiniDev20, donde ESSIA vive como sección. */
+export const HOME_URL = 'https://ninidev20.dev';
+
+/**
+ * Las direcciones públicas de cada copia del sitio: la raíz de essia.ninidev20.dev
+ * (base '') o ninidev20.dev/essia (base '/essia'). En la casa, Eidos se abre en
+ * ninidev20.dev/eidos.
+ */
+export function siteAddresses(base: string) {
+	if (!base) return { url: SITE_META.url, eidosApp: EXTERNAL_LINKS.eidosApp };
+	return { url: `${HOME_URL}${base}`, eidosApp: `${HOME_URL}/eidos/` };
+}
+
+/** El enlace «en línea» de un producto en esta copia del sitio. */
+export function liveUrlFor(product: { readonly liveUrl?: string }, base: string) {
+	if (product.liveUrl === EXTERNAL_LINKS.eidosApp) return siteAddresses(base).eidosApp;
+	return product.liveUrl;
+}

@@ -1,6 +1,14 @@
 <script lang="ts">
-	import { ESSIA_PRODUCTS, LICENSE_INFO, NAV_ITEMS, SITE_META } from '#lib/data/ecosystem.js';
+	import {
+		ESSIA_PRODUCTS,
+		LICENSE_INFO,
+		NAV_ITEMS,
+		SITE_META,
+		siteAddresses
+	} from '#lib/data/ecosystem.js';
 	import EssiaEmblem from './EssiaEmblem.svelte';
+
+	const { eidosApp } = siteAddresses(__ESSIA_BASE__);
 </script>
 
 <footer class="site-footer">
@@ -47,7 +55,8 @@
 			<h2 class="footer-heading">Código y comunidad</h2>
 			<ul class="footer-list">
 				<li>
-					<a href="https://eidos.essia.ninidev20.dev" rel="noopener">ESSIA Eidos en línea ↗</a>
+					<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
+					<a href={eidosApp} rel="noopener">ESSIA Eidos en línea ↗</a>
 				</li>
 				<li>
 					<a

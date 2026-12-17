@@ -14,7 +14,9 @@ import {
 	OPEN_SOURCE_PRINCIPLES,
 	PHILOSOPHY_PILLARS,
 	SITE_META,
-	getProductById
+	getProductById,
+	liveUrlFor,
+	siteAddresses
 } from '../src/lib/data/ecosystem.ts';
 
 void describe('ESSIA ecosystem data invariants', async () => {
@@ -106,5 +108,21 @@ void describe('Eidos en línea', async () => {
 			enLinea.map((p) => [p.id, p.liveUrl]),
 			[['eidos', 'https://eidos.essia.ninidev20.dev']]
 		);
+	});
+});
+
+void describe('ESSIA en su subdominio y en ninidev20.dev/essia', async () => {
+	await it('la copia de la raíz conserva sus direcciones de siempre', () => {
+		const { url, eidosApp } = siteAddresses('');
+		assert.equal(url, 'https://essia.ninidev20.dev');
+		assert.equal(eidosApp, 'https://eidos.essia.ninidev20.dev');
+	});
+
+	await it('en la casa de NiniDev20 apunta a ninidev20.dev/essia y a /eidos', () => {
+		const { url, eidosApp } = siteAddresses('/essia');
+		assert.equal(url, 'https://ninidev20.dev/essia');
+		assert.equal(eidosApp, 'https://ninidev20.dev/eidos/');
+		assert.equal(liveUrlFor(getProductById('eidos'), '/essia'), 'https://ninidev20.dev/eidos/');
+		assert.equal(liveUrlFor(getProductById('eidos'), ''), 'https://eidos.essia.ninidev20.dev');
 	});
 });

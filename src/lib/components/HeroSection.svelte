@@ -1,6 +1,8 @@
 <script lang="ts">
-	import { EXTERNAL_LINKS, SITE_META } from '#lib/data/ecosystem.js';
+	import { SITE_META, siteAddresses } from '#lib/data/ecosystem.js';
 	import EssiaEmblem from './EssiaEmblem.svelte';
+
+	const { eidosApp } = siteAddresses(__ESSIA_BASE__);
 </script>
 
 <section id="inicio" class="hero" aria-labelledby="hero-title">
@@ -31,7 +33,7 @@
 
 		<div class="hero-actions">
 			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
-			<a href={EXTERNAL_LINKS.eidosApp} class="essia-btn essia-btn--primary" rel="noopener">
+			<a href={eidosApp} class="essia-btn essia-btn--primary" rel="noopener">
 				<span>Probar ESSIA Eidos</span>
 				<span aria-hidden="true">↗</span>
 			</a>
