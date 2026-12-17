@@ -8,7 +8,6 @@
 		"src",
 		"tests",
 		"vite.config.ts",
-		"scripts",
 		"cloudflare.config.ts",
 		"prettier.config.js",
 		"eslint.config.js"
