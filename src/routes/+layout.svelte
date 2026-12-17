@@ -1,13 +1,15 @@
 <script lang="ts">
 	import '#lib/styles/tokens.css';
 	import '#lib/styles/base.css';
-	import { EXTERNAL_LINKS, SITE_META } from '#lib/data/ecosystem.js';
+	import { asset } from '$app/paths';
+	import { EXTERNAL_LINKS, SITE_META, siteAddresses } from '#lib/data/ecosystem.js';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
 
-	const canonical = `${SITE_META.url}/`;
-	const ogImage = `${SITE_META.url}${SITE_META.ogImage.path}`;
+	const { url } = siteAddresses(__ESSIA_BASE__);
+	const canonical = `${url}/`;
+	const ogImage = `${url}${SITE_META.ogImage.path}`;
 
 	// Datos estructurados: el sitio y quien lo publica. Todo es contenido fijo del repo.
 	const jsonLd = JSON.stringify({
@@ -29,8 +31,8 @@
 
 <svelte:head>
 	<!-- Archivo propio (no data URI) para que los buscadores puedan mostrar el ícono. -->
-	<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-	<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+	<link rel="icon" href={asset('favicon.svg')} type="image/svg+xml" />
+	<link rel="apple-touch-icon" href={asset('apple-touch-icon.png')} />
 	<title>{SITE_META.title}</title>
 	<meta name="description" content={SITE_META.description} />
 	<link rel="canonical" href={canonical} />

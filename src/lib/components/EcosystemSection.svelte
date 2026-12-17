@@ -1,10 +1,16 @@
 <script lang="ts">
-	import { ESSIA_PRODUCTS, getProductById, type ProductId } from '#lib/data/ecosystem.js';
+	import {
+		ESSIA_PRODUCTS,
+		getProductById,
+		liveUrlFor,
+		type ProductId
+	} from '#lib/data/ecosystem.js';
 	import DisciplineSandbox from './DisciplineSandbox.svelte';
 	import ProductGlyph from './ProductGlyph.svelte';
 
 	let selectedId = $state<ProductId>('eidos');
 	let selectedProduct = $derived(getProductById(selectedId));
+	let liveUrl = $derived(liveUrlFor(selectedProduct, __ESSIA_BASE__));
 
 	function handlePointerMove(event: PointerEvent) {
 		const target = event.currentTarget as HTMLElement | null;
@@ -66,9 +72,9 @@
 					{selectedProduct.honestyNote}
 				</p>
 
-				{#if selectedProduct.liveUrl}
+				{#if liveUrl}
 					<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
-					<a href={selectedProduct.liveUrl} class="essia-btn essia-btn--primary" rel="noopener">
+					<a href={liveUrl} class="essia-btn essia-btn--primary" rel="noopener">
 						<span>Abrir {selectedProduct.name}</span>
 						<span aria-hidden="true">↗</span>
 					</a>

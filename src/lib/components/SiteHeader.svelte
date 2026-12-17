@@ -1,6 +1,8 @@
 <script lang="ts">
-	import { EXTERNAL_LINKS, NAV_ITEMS } from '#lib/data/ecosystem.js';
+	import { NAV_ITEMS, siteAddresses } from '#lib/data/ecosystem.js';
 	import EssiaEmblem from './EssiaEmblem.svelte';
+
+	const { eidosApp } = siteAddresses(__ESSIA_BASE__);
 
 	let menuOpen = $state(false);
 
@@ -33,7 +35,7 @@
 
 		<div class="dock-actions">
 			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
-			<a href={EXTERNAL_LINKS.eidosApp} class="status-pill" rel="noopener">
+			<a href={eidosApp} class="status-pill" rel="noopener">
 				<span class="status-dot" aria-hidden="true"></span>
 				<span>Abrir Eidos ↗</span>
 			</a>
@@ -64,7 +66,7 @@
 				{/each}
 			</ul>
 			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- enlace externo -->
-			<a href={EXTERNAL_LINKS.eidosApp} class="mobile-link" rel="noopener" onclick={closeMenu}>
+			<a href={eidosApp} class="mobile-link" rel="noopener" onclick={closeMenu}>
 				Abrir ESSIA Eidos ↗
 			</a>
 			<a href="#comunidad" class="essia-btn essia-btn--primary mobile-cta" onclick={closeMenu}>
