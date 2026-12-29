@@ -1,5 +1,7 @@
 # ESSIA Site
 
+> **La página de ESSIA se mudó.** Desde el 28 de diciembre de 2026 vive en [ninidev20.dev/essia](https://ninidev20.dev/essia/) y se edita en [ninidev20/ninidev20.dev](https://github.com/ninidev20/ninidev20.dev). Este repositorio solo mantiene la redirección desde `essia.ninidev20.dev`.
+
 Página oficial de **ESSIA** — _«La esencia de crear»_, una familia de herramientas creativas open source centrada en la identidad, la libertad y la capacidad humana de crear.
 
 ## La familia ESSIA
